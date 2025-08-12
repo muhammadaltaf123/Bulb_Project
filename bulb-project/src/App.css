@@ -1,0 +1,53 @@
+.app {
+  height: 100vh;
+  width: 100vw;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  transition: background-color 0.5s ease;
+  margin: 0;
+  overflow: hidden;
+}
+
+.bulb-on {
+  background-color: rgba(255, 255, 150, 0.7);
+}
+
+.bulb-off {
+  background-color: #222;
+}
+
+.bulb-image {
+  max-width: 90vw;
+  max-height: 80vh;
+  width: auto;
+  height: auto;
+  object-fit: contain;
+  user-select: none;
+}
+
+.button-container {
+  margin-top: 30px;
+}
+
+.btn {
+   padding: 14px 36px;
+  border: none;
+  border-radius: 12px;
+  font-size: 18px;
+  cursor: pointer;
+  transition: background-color 0.3s ease, box-shadow 0.3s ease;
+  user-select: none;
+  background: linear-gradient(135deg, #4a90e2, #357ABD);
+  color: white;
+  box-shadow: 0 6px 12px rgba(70, 120, 220, 0.4);
+  font-weight: 600;
+  letter-spacing: 0.03em;
+}
+
+.btn:hover {
+ 
+   background: linear-gradient(135deg, #357ABD, #2a5d9f);
+  box-shadow: 0 8px 20px rgba(50, 90, 170, 0.6);
+}
